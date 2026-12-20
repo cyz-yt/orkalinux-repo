@@ -1,24 +1,24 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sun, 20 Dec 2026 13:07:02 +0000
+Date: Sun, 20 Dec 2026 13:15:33 +0000
 Description: OrkaLinux packages
 Label: OrkaLinux
 Origin: OrkaLinux
 Suite: stable
 MD5Sum:
- bce76996f26689bf47aff64c86e0f45f             1484 Release
- 1e0904d3ab1b4428f779f2bfdb74fd65             1909 main/binary-amd64/Packages
- f0c30a7994fdc1881d66af6fc0975735              895 main/binary-amd64/Packages.gz
+ f1e1524acc49e63de651c26b818c9a48             1484 Release
+ 17f60e6d16a4ff7aaf7a0a064534a96a             1909 main/binary-amd64/Packages
+ a8a4547e7a148fa2178dece27179ff1e              891 main/binary-amd64/Packages.gz
 SHA1:
- 6caa2ca63e70c79e5f9c19c79b0e5c846158bdec             1484 Release
- b95df9da708191020e29bf8a70a1d98e52b66f8f             1909 main/binary-amd64/Packages
- d79244bd43fe4a7115401b9fc37c9a4b9e209c32              895 main/binary-amd64/Packages.gz
+ 2f2a662d70dbfcd6ba91382ebd4c790e213a9a21             1484 Release
+ c4e0d9d8a4fa999fd4be20f0af25bcb63b30bf7b             1909 main/binary-amd64/Packages
+ ca2a6180c0d59cfd4c2f55ee99098ee788d9126f              891 main/binary-amd64/Packages.gz
 SHA256:
- 39a31f0a57e829d059219f48a0fc697f60c32fba682be6ab32e6df5cb4478563             1484 Release
- a9fa7e97bee6ffd261498c5e9b28421b1b51edc71062eae2f50b26c19947f93d             1909 main/binary-amd64/Packages
- 9f2c7fffd7d369a285974eab0beff7fef93a33967894b229d0270ca4e625ef4a              895 main/binary-amd64/Packages.gz
+ e2d4255bc8627071956b00a2a94688116533e0a67c61062abe1318bb1b601b60             1484 Release
+ e12ab7546e9cf3df968e9bae42d1c533fe32155b084f2f7fa164289cc3ad529c             1909 main/binary-amd64/Packages
+ bf939bdb0780896eedeec0335292be10fc0ea95d8cf7972e23fede7c23ad89fe              891 main/binary-amd64/Packages.gz
 SHA512:
- b570e40470fccbce6e38b32f37c93455ef1ffd0d9acfea65faf7fe6b0733f9008a0021392ec56686f1597143c469f19f02f8ec751870ada14cab677281f2b2a5             1484 Release
- 077a5ad6aec079ed94340de870bda6fb269746e6e2444cf2fcd91b2ef9f9a6f596d0cce507c5a8e4649d89f6cc6f9175ae88bf3664a69d8fa1ddd5bb28c7c6c4             1909 main/binary-amd64/Packages
- 00a7ad3d2aa77009eca7171be68ce49a7bea7a451870bad9fd00fadcab00dceb3f7a0826014536a78a5a0090a2a215539d0358a59718dfb8c34b237395ac914f              895 main/binary-amd64/Packages.gz
+ 72bd653c00c9f3ef3ed55609b138fdb89a6e0afa6f29d79dedc7b2446faad5a9dc4182348b96e93d32d3072a42eeef088a56ea60fbe83ffaab9f80ca8ee87272             1484 Release
+ 817ce34253ffcb44204e694d57ddf0a27a0e108d6f26bd2a0ccca008b20bc86734853394475de61fc273b63d5b47ea86b65ade39dd2e8cf987339873ee5450b7             1909 main/binary-amd64/Packages
+ 3aa86c62aaee3d6869bf1d04991be174d10800910fcdc8742ea5ac5637c0baf490ee0b8b932ef782a1434ac33cc926c11c5fc8e24793c31278d7d0cc15e89470              891 main/binary-amd64/Packages.gz
