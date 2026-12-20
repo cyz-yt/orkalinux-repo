@@ -15,17 +15,17 @@ Description: OrkaLinux repository key
 
 Package: orkalinux-base
 Architecture: all
-Version: 3.0+202611272150
+Version: 3.1.0+202612201306
 Priority: optional
 Section: misc
 Maintainer: _inc0gnit0 <https://github.com/cyz-yt>
 Depends: python3, python3-gi
-Filename: pool/main/orkalinux-base_3.0+202611272150_all.deb
-Size: 899820
-MD5sum: dbcfa765048445b4dd25f8c816a8239a
-SHA1: 9e83ec10531f0ec800219579f5d2dff543529bdc
-SHA256: cc39fd657fda0a20cc32423a753350b21b0ffde737396b6bec4d19412e8d9e2a
-SHA512: 0dc9e2ab22a47cfaee434b1faffd5ab35f8e9b20757b7914dc92e3c6bd134e43133dfbf41b8721bb08eaa136835361a00ac1e92f6cd7af98a0ec35cf5e367c3e
+Filename: pool/main/orkalinux-base_3.1.0+202612201306_all.deb
+Size: 905888
+MD5sum: 3e71ca77dbf28461c2f7a59b32deafea
+SHA1: a93ab34cea5bcf0b32b3a8c59d2a1effa2ec09d4
+SHA256: c4d390321341b7099b0a9aa4b4175a4ccd50f47d26b3b45cbb44bce9221e3209
+SHA512: 3037e59b77373eef33863201921e186a56ab5af3e4e9bb2b3e15a572eb04f47ac695d599ab6b7412f9ad75376c5977f5e66775874e51dcb2047fede5014ea320
 Homepage: https://github.com/cyz-yt/OrkaLinux
 Description: OrkaLinux apps, login screens and desktop look
 
